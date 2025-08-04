@@ -1,0 +1,78 @@
+.navbar {
+  background: #2d3a4e !important;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: none;
+}
+
+.navbar .navbar-brand, .navbar .text-light, .navbar .fw-semibold {
+  color: #fff !important;
+}
+
+body {
+  background: #fff !important;
+  color: #111 !important;
+}
+
+.card {
+  background: #fff !important;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px 0 #e0e0e0;
+  color: #111;
+}
+
+.navbar, .navbar-brand, .nav-link {
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.nav-link, .nav-link:visited {
+  color: #111 !important;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #007bff !important;
+  text-shadow: none;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #111;
+  text-shadow: none;
+}
+
+.btn-primary {
+  background: #007bff;
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+  color: #fff;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0056b3;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #f0f0f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #e0e0e0;
+  border-radius: 8px;
+} 
